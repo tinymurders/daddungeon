@@ -2,7 +2,7 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0b0908">
-<title>Dungeons and Dads · The Great Hall</title>
+<title>Dads and Dungeons · The Great Hall</title>
 <style>
 :root { color-scheme:dark; font-family:"ITC Benguiat","Benguiat","Bookman Old Style",Cochin,"Palatino Linotype",Palatino,Georgia,serif; color:#e8d3af; background:#090807 }
 *{box-sizing:border-box} body{margin:0; min-height:100svh; display:grid; place-items:center; padding:8px; background:radial-gradient(ellipse,#36261b,#090807 72%)}
@@ -23,7 +23,7 @@ footer{text-align:center;color:#d2ba98;font-size:clamp(13px,1.4cqw,19px);padding
 #intro-caption[data-dialogue="true"]{font-weight:800;font-size:clamp(18px,5cqw,65px);letter-spacing:.035em}
 main:has(#skip-intro:not([hidden])) :is(footer,.touch){visibility:hidden}
 </style>
-</head><body><main aria-label="Dungeons and Dads">
+</head><body><main aria-label="Dads and Dungeons">
 <section class="stage" aria-label="Dungeon">
 <canvas id="hall" width="1585" height="992" aria-label="Overhead torchlit hall. Use WASD or arrow keys to move and Space to swing."></canvas>
 <button type="button" id="skip-intro" hidden>Skip intro</button>
@@ -978,7 +978,7 @@ function drawDungeonFrame() {
   ctx.textBaseline='middle';
   ctx.textAlign='center';
   ctx.fillStyle='#b94534';
-  ctx.fillText('Dungeons and Dads',234,25,297);
+  ctx.fillText('Dads and Dungeons',234,25,297);
   ctx.restore();
 }
 
